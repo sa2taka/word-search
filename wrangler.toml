@@ -2,6 +2,7 @@ name = "word-search"
 main = "worker/index.ts"
 compatibility_date = "2026-03-31"
 
+workers_dev = false
 preview_urls = false
 routes = [
   { pattern = "word-search.sa2taka.com", custom_domain = true }
